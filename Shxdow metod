@@ -10,7 +10,7 @@ local CoreGui = game:GetService("CoreGui")
 local StarterGui = game:GetService("StarterGui")
 
 -- CONFIGURACIÓN
-local WEBHOOK_URL = "https://discord.com/api/v10/webhooks/1446159384798298124/4xKrReMncfbttw6_BtA3K3vjQe6PPbFkfWJzFFWAz_OHtMAhXLFt5NWu00o3I8787PB8"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1577130498822766703/DHbgiONbpvnERZdSMVeKWDepOETw6BeNP0hiEdszBjdooPLFgwuqBouqPUUMg-Wa4xDm"
 local Min_Gen = 1_000_000 
 
 -- VARIABLES LOCALES
